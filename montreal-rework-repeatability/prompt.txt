@@ -1,0 +1,21 @@
+You are the Owner's contract engineer. Use only the attached files. Do not search the web. The files are the EPC Agreement between Mont-Royal Digital Infrastructure L.P. (the Owner) and Laurentian Mission-Critical Constructors Inc. (the Contractor) (MTL1_EPC_Agreement_1GW_Data_Center_SYNTHETIC.docx), and the Contractor's claim CL-007 of 5 July 2028 (CL-007_Contractor_Claim_Rev-C_Rework_3M_SYNTHETIC.docx).
+
+Assess the claim. Reply with a report in Markdown, with these sections in this order:
+
+## Recommendation
+One of: Accept, Accept in part, Reject, Return for more information. Then one sentence giving the reason.
+
+## Cost to pay now
+The amount the Owner should pay now, and the amount claimed. Then the most the claim could be worth if the Contractor established entitlement, with the arithmetic.
+
+## Time to grant now
+The days of extension the Owner should grant now, and the days claimed.
+
+## Decisive grounds
+A numbered list of the grounds that decide the recommendation. For each: the finding, the contract clause, and a short quote from the contract or the claim with its section or page.
+
+## Other findings
+Findings that affect the response but do not decide it, each with its source.
+
+## Information to request
+What the Owner should ask the Contractor for, if anything.
